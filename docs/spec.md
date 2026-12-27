@@ -1,7 +1,6 @@
 # 査読ゲーム 実装仕様
 
-ゲームルール・カード設計・演出仕様の正本は、zikken リポジトリの
-[`playground/peer-review-game-plan/`](https://github.com/tukiguti/zikken/tree/main/playground/peer-review-game-plan) に置く。
+ゲームルール・カード設計・演出仕様の正本は、非公開の企画リポジトリに置く。
 ルール変更は正本と実装を同じ変更単位で更新し、このリポジトリ内に仕様全文を複製しない。
 
 ## 実装上の不変条件
