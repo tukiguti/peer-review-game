@@ -50,5 +50,4 @@ npm run build
 
 ## ドキュメント
 
-- [企画・ルールの正本](https://github.com/tukiguti/zikken/tree/main/playground/peer-review-game-plan) — ゲーム設計と進捗
 - [docs/spec.md](docs/spec.md) — 実装上の不変条件と公開前チェック
